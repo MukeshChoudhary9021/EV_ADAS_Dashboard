@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Build folders
+build/
+dist/
+
+# STM32
+Debug/
+Release/
+
+# Windows
+Thumbs.db
+
+# macOS
+.DS_Store
